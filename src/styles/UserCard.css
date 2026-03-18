@@ -1,0 +1,79 @@
+.user-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+  align-self: start;
+}
+
+.user-card:hover {
+  transform: translateY(-2px);
+}
+
+.user-card-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.user-name-button {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #2563eb;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+}
+
+.user-name-button:hover {
+  text-decoration: underline;
+}
+
+.user-email {
+  margin-top: 8px;
+  color: #6b7280;
+  word-break: break-word;
+}
+
+.details-toggle-button {
+  border: none;
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 8px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.user-details {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.user-details p {
+  margin: 8px 0;
+  line-height: 1.5;
+  color: #374151;
+}
+
+.user-details span {
+  font-weight: 700;
+  color: #111827;
+}
+
+@media (max-width: 640px) {
+  .user-card-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .details-toggle-button {
+    width: 100%;
+  }
+}
